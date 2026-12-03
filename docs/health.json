@@ -1,17 +1,17 @@
 {
  "status": "alert",
  "days": 30,
- "rolling_mae": 36.97,
- "rolling_mae_naive_168": 91.66,
+ "rolling_mae": 36.63,
+ "rolling_mae_naive_168": 89.81,
  "backtest_mae": 19.58,
- "coverage_80": 0.753,
+ "coverage_80": 0.767,
  "alert_threshold": 29.37,
  "drift_psi": {
-  "load_fc": 0.076,
-  "residual_load_fc": 0.187,
-  "wind_ns": 0.284,
-  "temp": 1.17
+  "load_fc": 0.135,
+  "residual_load_fc": 0.171,
+  "wind_ns": 0.16,
+  "temp": 1.811
  },
  "drift_alert": true,
- "updated_at": "2026-11-30T22:51:39+00:00"
+ "updated_at": "2026-12-03T11:58:29+00:00"
 }
