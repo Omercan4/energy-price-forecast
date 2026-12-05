@@ -7,11 +7,11 @@
  "coverage_80": 0.756,
  "alert_threshold": 29.37,
  "drift_psi": {
-  "load_fc": 0.096,
-  "residual_load_fc": 0.105,
-  "wind_ns": 0.209,
-  "temp": 0.075
+  "load_fc": 0.095,
+  "residual_load_fc": 0.106,
+  "wind_ns": 0.21,
+  "temp": 0.076
  },
  "drift_alert": false,
- "updated_at": "2026-12-05T16:40:42+00:00"
+ "updated_at": "2026-12-05T18:22:03+00:00"
 }
