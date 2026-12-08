@@ -10,8 +10,8 @@
   "load_fc": 0.106,
   "residual_load_fc": 0.124,
   "wind_ns": 0.179,
-  "temp": 0.153
+  "temp": 0.152
  },
  "drift_alert": false,
- "updated_at": "2026-12-08T19:16:01+00:00"
+ "updated_at": "2026-12-08T19:52:25+00:00"
 }
