@@ -9,9 +9,9 @@
  "drift_psi": {
   "load_fc": 0.234,
   "residual_load_fc": 0.041,
-  "wind_ns": 0.011,
+  "wind_ns": 0.01,
   "temp": 0.22
  },
  "drift_alert": false,
- "updated_at": "2026-12-17T14:43:46+00:00"
+ "updated_at": "2026-12-17T15:59:54+00:00"
 }
