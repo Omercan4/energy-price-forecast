@@ -8,10 +8,10 @@
  "alert_threshold": 29.37,
  "drift_psi": {
   "load_fc": 0.028,
-  "residual_load_fc": 0.018,
-  "wind_ns": 0.052,
-  "temp": 0.107
+  "residual_load_fc": 0.017,
+  "wind_ns": 0.053,
+  "temp": 0.108
  },
  "drift_alert": false,
- "updated_at": "2026-12-29T16:03:36+00:00"
+ "updated_at": "2026-12-29T17:30:00+00:00"
 }
